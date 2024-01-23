@@ -117,12 +117,12 @@
 ---
 ## Avalanche
 ### Mainnet
-- **Network Id**: 0x1.avax
+- **Network Id**: 0xa86a.avax
 - **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
 - **Fee**: 0.003 AVAX
 - **Connections**:
 ### Testnet
-- **Network Id**: 0x1.fuji
+- **Network Id**: 0xa869.fuji
 - **Contract Address**: 0xb8baf62BEd55366042c0aF3ed5AE114609bf77AA
 - **Fee**: 
 - **Connections**:
