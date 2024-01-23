@@ -7,10 +7,10 @@ xCall is a cross-chain messaging interface deployable on any protocol​ is a st
 ## Expansion
 xCall is currently deployed on the following chains.
 - [ICON](xCall-Deployment-Info#icon)
-- [Havah](#havah)
-- [Archway](#archway)
-- [Neutron](#neutron)
-- [Injective](#injective)
-- [Ethereum](#ethereum)
-- [BSC](#bsc)
-- [Avalanche](#avalanche)
+- [Havah](xCall-Deployment-Info#havah)
+- [Archway](xCall-Deployment-Info#archway)
+- [Neutron](xCall-Deployment-Info#neutron)
+- [Injective](xCall-Deployment-Info#injective)
+- [Ethereum](xCall-Deployment-Info#ethereum)
+- [BSC](xCall-Deployment-Info#bsc)
+- [Avalanche](xCall-Deployment-Info#avalanche)
