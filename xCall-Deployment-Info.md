@@ -15,8 +15,12 @@
 - **Contract Address**: cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83
 - **Fee**: 
 - **Connections**:
-    - **IBC**: Archway, Neutron, Injective 
-    - **BTP**: BSC, ETH, Havah
+    - **IBC**: 
+        - **Address**: cx27d5d8af883b7f0a69377e4cb05648adff6f695b
+        - **Connected Chains**: Archway, Neutron, Injective 
+    - **BTP**: 
+        - **Address**: cx2e230f2f91f7fe0f0b9c6fe1ce8dbba9f74f961a
+        - **Connected Chains**: BSC, ETH, Havah
 
 ---
 ## Archway
@@ -26,7 +30,7 @@
 - **Fee**: 0 arch
 - **Connections**:
     - **IBC**: 
-        - **Address**: 
+        - **Address**: archway1rujqm6c555jv4zaa6q0x0fcc7mk4ca4zgyg9gt3xhzzw0933g63qk4v0zl
         - **Connected Chains**: ICON 
 ### Testnet
 - **Network Id**: archway
@@ -82,7 +86,7 @@
 - **Connections**:
     - **BTP**: 
         - **Address**: 
-        - **Connected Chains**: ICON
+        - **Connected Chains**: ICON, BSC
 
 ### Testnet
 - **Network Id**: 0xaa36a7.eth2
@@ -91,7 +95,7 @@
 - **Connections**:
     - **BTP**:
         - **Address**: 0xC4EdF38698De55aCa72f35b6cEcdF11560dA8e3a
-        - **Connected Chains**: ICON
+        - **Connected Chains**: ICON, BSC, Havah
 ---
 ## BSC
 ### Mainnet
@@ -101,7 +105,7 @@
 - **Connections**:
     **BTP**:
         - **Address**: 0x24415977c566f9300Ea6F0aC75AEA0c09C500e46
-        - **Connected Chains**: ICON
+        - **Connected Chains**: ICON, ETH
 ### Testnet
 - **Network Id**: 0x61.bsc
 - **Contract Address**: 0xC938B1B7C20D080Ca3B67eebBfb66a75Fb3C4995
@@ -109,7 +113,7 @@
 - **Connections**:
     - **BTP**:
         - **Address**: 0x759211c693728f731e1E06B7CE9Ed7b50359CE03
-        - **Connected Chains**: ICON
+        - **Connected Chains**: ICON, ETH, Havah
 ---
 ## Avalanche
 ### Mainnet
