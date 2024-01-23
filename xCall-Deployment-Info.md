@@ -135,5 +135,5 @@
 - **Contract Address**: cxf35c6158382096ea8cf7c54ee338ddfcaf2869a3
 - **Fee**: 
 - **Connections**:
-    - **BTP**: ICON
+    - **BTP**: ICON, ETH, BSC
 
