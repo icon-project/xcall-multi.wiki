@@ -1,0 +1,135 @@
+## ICON
+### Mainnet
+- **Network Id**: 0x1.icon
+- **Contract Address**: cxa07f426062a1384bdd762afa6a87d123fbc81c75
+- **Fee**: 0.25 ICX
+- **Connections**:
+    - **IBC**: 
+        - **Address**: cx622bbab73698f37dbef53955fd3decffeb0b0c16
+        - **Connected Chains**: Archway, Neutron, Injective 
+    - **BTP**: 
+        - **Address**: cxee7a00755a757e3c519a0616456030e33dc9d47f
+        - **Connected Chains**: BSC, ETH
+### Lisbon Testnet
+- **Network Id**: 0x2.icon
+- **Contract Address**: cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83
+- **Fee**: 
+- **Connections**:
+    - **IBC**: Archway, Neutron, Injective 
+    - **BTP**: BSC, ETH, Havah
+
+---
+## Archway
+### Mainnet
+- **Network Id**: archway-1
+- **Contract Address**: archway19hzhgd90etqc3z2qswumq80ag2d8het38r0al0r4ulrly72t20psdrpna6
+- **Fee**: 0 arch
+- **Connections**:
+    - **IBC**: 
+        - **Address**: 
+        - **Connected Chains**: ICON 
+### Testnet
+- **Network Id**: archway
+- **Contract Address**: archway1h04c8eqr99dnsw6wqx80juj2vtuxth70eh65cf6pnj4zan6ms4jqshc5wk
+- **Fee**: 0 arch
+- **Connections**:
+    - **IBC**: 
+        - **Address**: archway1g50cyunyu38lfvx38ehwuwur9na7r4lfkthhwrr8j54ays68y46q292w0e
+        - **Connected Chains**: ICON 
+
+---
+## Neutron
+### Mainnet
+- **Network Id**: neutron-1
+- **Contract Address**: neutron1g28ca6axwkar5fuhhfcgua2807njh795nvrz6qf75u3xpv805y7sugakf9
+- **Fee**: 0 ntrn
+- **Connections**:
+    - **IBC**: 
+        - **Address**: neutron1fsxayjp6djfk00v9m79fuuku885a4c6kz7sj9wn0yw0wv4luntmq00rty5
+        - **Connected Chains**: ICON 
+### Testnet
+- **Network Id**: neutron
+- **Contract Address**: neutron164uehrt5zp6y9atz3x595zwad2vtk7gr5tpvmnj8nqqlc9a0g4xs4sqg0m
+- **Fee**: 0 ntrn
+- **Connections**:
+    - **IBC**: 
+        - **Address**: neutron1nrxr68ca72pl6rvkj27jxddt6wf9cnqy6zamtfnn7wcm6dxneugq26xxw7
+        - **Connected Chains**: ICON 
+---
+## Injective
+### Mainnet
+- **Network Id**: injective-1
+- **Contract Address**: inj177fx40l0g3jqmtmmuyl2zhrjvhr3knvthlr0ul
+- **Fee**: 0 inj
+- **Connections**:
+    - **IBC**: 
+        - **Address**: inj14980ljp04rfcw67lzk0whmjwyt67xt2m3smk8q
+        - **Connected Chains**: ICON 
+### Testnet
+- **Network Id**: injective
+- **Contract Address**: inj1mxqp64mphz2t79hz7dr4xl9593v7mrpy3srehm
+- **Fee**: 0 ntrn
+- **Connections**:
+    - **IBC**: 
+        - **Address**: inj1k5nwz0ctk98k7zwn95jjy2klhfpgufklnt0sgq
+        - **Connected Chains**: ICON 
+---
+## Ethereum
+### Mainnet
+- **Network Id**: 0x1.eth
+- **Contract Address**: 0xfc83a3f252090b26f92f91dfb9dc3eb710adaf1b
+- **Fee**: 
+- **Connections**:
+    - **BTP**: 
+        - **Address**: 
+        - **Connected Chains**: ICON
+
+### Testnet
+- **Network Id**: 0xaa36a7.eth2
+- **Contract Address**: 0x8E302b2fD7C10A0033e48EB0602Db3C7d6E0F506
+- **Fee**: 
+- **Connections**:
+    - **BTP**:
+        - **Address**: 0xC4EdF38698De55aCa72f35b6cEcdF11560dA8e3a
+        - **Connected Chains**: ICON
+---
+## BSC
+### Mainnet
+- **Network Id**: 0x38.bsc
+- **Contract Address**: 0xfc83a3f252090b26f92f91dfb9dc3eb710adaf1b
+- **Fee**: 
+- **Connections**:
+    **BTP**:
+        - **Address**: 0x24415977c566f9300Ea6F0aC75AEA0c09C500e46
+        - **Connected Chains**: ICON
+### Testnet
+- **Network Id**: 0x61.bsc
+- **Contract Address**: 0xC938B1B7C20D080Ca3B67eebBfb66a75Fb3C4995
+- **Fee**: 
+- **Connections**:
+    - **BTP**:
+        - **Address**: 0x759211c693728f731e1E06B7CE9Ed7b50359CE03
+        - **Connected Chains**: ICON
+---
+## Avalanche
+### Mainnet
+- **Network Id**: 0x1.avax
+- **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
+- **Fee**: 0.003 AVAX
+- **Connections**:
+### Testnet
+- **Network Id**: 0x1.fuji
+- **Contract Address**: 0xb8baf62BEd55366042c0aF3ed5AE114609bf77AA
+- **Fee**: 
+- **Connections**:
+---
+## Havah
+### Mainnet
+- Not deployed on mainnnet
+### Testnet
+- **Network Id**: 0x111.icon
+- **Contract Address**: cxf35c6158382096ea8cf7c54ee338ddfcaf2869a3
+- **Fee**: 
+- **Connections**:
+    - **BTP**: ICON
+
