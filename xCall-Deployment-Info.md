@@ -103,7 +103,7 @@
 - **Contract Address**: 0xfc83a3f252090b26f92f91dfb9dc3eb710adaf1b
 - **Fee**: 
 - **Connections**:
-    **BTP**:
+    - **BTP**:
         - **Address**: 0x24415977c566f9300Ea6F0aC75AEA0c09C500e46
         - **Connected Chains**: ICON, ETH
 ### Testnet
