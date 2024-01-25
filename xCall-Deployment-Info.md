@@ -13,7 +13,7 @@
 ### Lisbon Testnet
 - **Network Id**: 0x2.icon
 - **Contract Address**: cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83
-- **Fee**: 
+- **Fee**: 0.1 ICX
 - **Connections**:
     - **IBC**: 
         - **Address**: cx27d5d8af883b7f0a69377e4cb05648adff6f695b
@@ -46,7 +46,7 @@
 ### Mainnet
 - **Network Id**: neutron-1
 - **Contract Address**: neutron1g28ca6axwkar5fuhhfcgua2807njh795nvrz6qf75u3xpv805y7sugakf9
-- **Fee**: 0 ntrn
+- **Fee**: 0.4 ntrn
 - **Connections**:
     - **IBC**: 
         - **Address**: neutron1fsxayjp6djfk00v9m79fuuku885a4c6kz7sj9wn0yw0wv4luntmq00rty5
@@ -64,7 +64,7 @@
 ### Mainnet
 - **Network Id**: injective-1
 - **Contract Address**: inj177fx40l0g3jqmtmmuyl2zhrjvhr3knvthlr0ul
-- **Fee**: 0 inj
+- **Fee**: 0.005 inj
 - **Connections**:
     - **IBC**: 
         - **Address**: inj14980ljp04rfcw67lzk0whmjwyt67xt2m3smk8q
@@ -72,7 +72,7 @@
 ### Testnet
 - **Network Id**: injective
 - **Contract Address**: inj1mxqp64mphz2t79hz7dr4xl9593v7mrpy3srehm
-- **Fee**: 0 ntrn
+- **Fee**: 0 inj
 - **Connections**:
     - **IBC**: 
         - **Address**: inj1k5nwz0ctk98k7zwn95jjy2klhfpgufklnt0sgq
@@ -82,7 +82,7 @@
 ### Mainnet
 - **Network Id**: 0x1.eth
 - **Contract Address**: 0xfc83a3f252090b26f92f91dfb9dc3eb710adaf1b
-- **Fee**: 
+- **Fee**: 0 eth
 - **Connections**:
     - **BTP**: 
         - **Address**: 
@@ -91,7 +91,7 @@
 ### Testnet
 - **Network Id**: 0xaa36a7.eth2
 - **Contract Address**: 0x8E302b2fD7C10A0033e48EB0602Db3C7d6E0F506
-- **Fee**: 
+- **Fee**: 0 eth
 - **Connections**:
     - **BTP**:
         - **Address**: 0xC4EdF38698De55aCa72f35b6cEcdF11560dA8e3a
@@ -101,7 +101,7 @@
 ### Mainnet
 - **Network Id**: 0x38.bsc
 - **Contract Address**: 0xfc83a3f252090b26f92f91dfb9dc3eb710adaf1b
-- **Fee**: 
+- **Fee**: 0 BNB
 - **Connections**:
     - **BTP**:
         - **Address**: 0x24415977c566f9300Ea6F0aC75AEA0c09C500e46
@@ -109,7 +109,7 @@
 ### Testnet
 - **Network Id**: 0x61.bsc
 - **Contract Address**: 0xC938B1B7C20D080Ca3B67eebBfb66a75Fb3C4995
-- **Fee**: 
+- **Fee**: 0 BNB
 - **Connections**:
     - **BTP**:
         - **Address**: 0x759211c693728f731e1E06B7CE9Ed7b50359CE03
@@ -124,7 +124,7 @@
 ### Testnet
 - **Network Id**: 0xa869.fuji
 - **Contract Address**: 0xb8baf62BEd55366042c0aF3ed5AE114609bf77AA
-- **Fee**: 
+- **Fee**: 0 AVAX
 - **Connections**:
 ---
 ## Havah
@@ -133,7 +133,7 @@
 ### Testnet
 - **Network Id**: 0x111.icon
 - **Contract Address**: cxf35c6158382096ea8cf7c54ee338ddfcaf2869a3
-- **Fee**: 
+- **Fee**: 0 HVH
 - **Connections**:
     - **BTP**: 
         - **Address**: cx60c1557a511326d16768b735c944023b514b55dc
