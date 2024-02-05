@@ -109,6 +109,12 @@
     - **BTP**:
         - **Address**: 0x24415977c566f9300Ea6F0aC75AEA0c09C500e46
         - **Connected Chains**: ICON, ETH
+    - **Layerzero**:
+        - **Address**: 0x8A30a5dfF069d9514032Ce0f3acb1e061925A02B
+        - **Connected Chains**: 
+    - **Wormhole**:
+        - **Address**: 0x5EA66080F222d8C7AF0c6f184ADa90c9b7f20b91
+        - **Connected Chains**: 
 ### Testnet
 - **Network Id**: 0x61.bsc
 - **Contract Address**: 0xC938B1B7C20D080Ca3B67eebBfb66a75Fb3C4995
@@ -124,6 +130,12 @@
 - **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
 - **Fee**: 0.003 AVAX
 - **Connections**:
+    - **Layerzero**:
+        - **Address**: 0x590D8B4E42481DB3Bf61F095fA9E3602211Bf3E3
+        - **Connected Chains**: 
+    - **Wormhole**:
+        - **Address**: 0xfD1ffDFD32e6D37ffa4B0Db6Cb02d65E7B5c86b8
+        - **Connected Chains**: 
 ### Testnet
 - **Network Id**: 0xa869.fuji
 - **Contract Address**: 0xb8baf62BEd55366042c0aF3ed5AE114609bf77AA
@@ -136,6 +148,9 @@
 - **Contract Address**: 0x7fdde482956770D148E055f9d2893f84a1B6B00B
 - **Fee**: 0.00045 ETH
 - **Connections**:
+    - **Wormhole**:
+        - **Address**: 0x27284f4B28b3B4fB75c8d6E583Dc26d071A344ba
+        - **Connected Chains**: 
 ### Testnet
 - **Network Id**: 0x14a33.base
 - **Contract Address**: 0xd6761944b408fE141BF82eA55E1290B4c26eED58
@@ -148,6 +163,12 @@
 - **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
 - **Fee**: 0.00045 ETH
 - **Connections**:
+    - **Layerzero**:
+        - **Address**: 0x8A30a5dfF069d9514032Ce0f3acb1e061925A02B
+        - **Connected Chains**: 
+    - **Wormhole**:
+        - **Address**: 0xEC535B12d91dAc4d0c1bDC44a41bc09A7c45bEAa
+        - **Connected Chains**: 
 ### Testnet
 - **Network Id**: 0x66eee.optimism
 - **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
@@ -160,6 +181,12 @@
 - **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
 - **Fee**: 0.00045 ETH
 - **Connections**:
+    - **Layerzero**:
+        - **Address**: 0x8A30a5dfF069d9514032Ce0f3acb1e061925A02B
+        - **Connected Chains**: 
+    - **Wormhole**:
+        - **Address**: 0xEC535B12d91dAc4d0c1bDC44a41bc09A7c45bEAa
+        - **Connected Chains**: 
 ### Testnet
 - **Network Id**: 0xaa37dc.arbitrum
 - **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
