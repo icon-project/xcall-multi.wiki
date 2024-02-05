@@ -11,7 +11,7 @@
 
 ### Message from Optimism to Avalanche via Wormhole
 - send message: https://optimistic.etherscan.io/tx/0xb5523a8373492c9a4f7eaecb59dcadfd5e795ceeb4b218784b5d559b35fe5efa
-- recv message: https://snowtrace.io/tx/0xb22041a2806d5df98ce4c628579ad3cc97409b4720540515214db4ff19f18cb0
+- recv message: https://snowtrace.io/tx/0xf9e832a53569355ac7dbfb9eeb212bd179542b6768d8747e506a2b05ae72fd60
 
 ### Message from Optimism to Base via Wormhole
 - send message :  https://optimistic.etherscan.io/tx/0xf1a33682edba4a7e2d0f6e96d4ab0ce87493b9895a3933cacaca9a1753920b77
@@ -22,14 +22,15 @@
 - recv message : https://optimistic.etherscan.io/tx/0xc7fb618ef5cbcfc8f0f9221bf98d5684c1d7b48a6b87620e775167b6ba1966e9
 
 ### Message from Arbitrum to Optimism via Wormhole
-- send message: https://arbiscan.io/tx/0x27bd0f97de2a769391f13e5fd4bd67e64880cf4ac1ec3a2c85840ac627659e46- recv message: https://optimistic.etherscan.io/tx/0xf1d8f232b2997bce05e20a8eb49dd23f5f1a1dfbd8a2367b63b782092ca6ea8f
+- send message: https://arbiscan.io/tx/0x27bd0f97de2a769391f13e5fd4bd67e64880cf4ac1ec3a2c85840ac627659e46
+- recv message: https://optimistic.etherscan.io/tx/0xf1d8f232b2997bce05e20a8eb49dd23f5f1a1dfbd8a2367b63b782092ca6ea8f
 
 ### Message from Optimism to Arbitrum via Wormhole
 - send message: https://optimistic.etherscan.io/tx/0x15671478b45a97924c5ff2cdec668ee7f8257a9784099336752385aa6a2e6e9e
 - recv message: https://arbiscan.io/tx/0xec32bc21e7b201ef776fd5737d25a7c862b6a4a9d446dc215319e37b2fc9ecc2
 
 ### Message from Arbitrum to Avalanche via Wormhole
-- send message: https://arbiscan.io/tx/0x1376e7bd3894c906eec0063d5b617f28058a1f51c9890c6f94739535b78afd1d- recv message: https://snowtrace.io/tx/0xab34c2f70e9e7a0961e25c4e4c0512ff561c7deb90f0777376050dcd1bb0fcce
+- send message: https://arbiscan.io/tx/0x1376e7bd3894c906eec0063d5b617f28058a1f51c9890c6f94739535b78afd1d- recv message: https://snowtrace.io/tx/0x09b6066f3f04319bc0a29575ddaecf106288b30fbe2e075b712c41e7fc56261b
 
 ### Message from Arbitrum to Base via Wormhole
 - send message :  https://arbiscan.io/tx/0x8a6b797be37c282c71a93433bd717a554502d9b2f3ee09a586e0bf76856c51d3
@@ -41,10 +42,10 @@
 
 ### Message from Base to Avalanche via Wormhole
 - send message :  https://basescan.org/tx/0x6bbcf642586bcb72b7aede7d73473bbb9d42d2042610d891ffec523a1159eb77
-- recv message : https://arbiscan.io/tx/0x5a4f11a427032fb1be1ceb3b776ee5722ca4008ed7175feceb603583afc8415e
+- recv message : https://snowtrace.io/tx/0xc23aa781003e70ca2e38b4ddd03d8ecb065b8050f103b31cb09c8d87933873d9
 
 ### Message from Avalanche to Base via Wormhole
-- send message :  https://basescan.org/tx/0x6bbcf642586bcb72b7aede7d73473bbb9d42d2042610d891ffec523a1159eb77
+- send message :  https://snowtrace.io/tx/0x6a980f13f10c15fa1e75edcaa764d5903c001fbf4ff7c2791b9230ce73ba6a3f
 - recv message : https://basescan.org/tx/0x25572c959477c8881d8b134d8eca96a41119c8c6a53c4a53466a061e08b264ad
 
 ### Message from Optimism to Binance via Layerzero
@@ -66,7 +67,7 @@
 - send message :  https://arbiscan.io/tx/0xd29d6e6b5472aea4c0f1e0285e9c4a721d569feda4f0dbc79fb60e6e0031fa4f
 - recv message : https://snowtrace.io/tx/0x4b7c8b08e6c35d360797e13dc3acb58cbbea254edd7f4e116416d1063428e656
 ### Message from Avalanche to Arbitrum via Layerzero
-- send message: https://snowtrace.io/tx/0x54ae01b74cb64dd4a33a4aa0229628d5cb685c29cfeb0b52d000d66ca39f89c0
+- send message: https://snowtrace.io/tx/0x8703c34ddf688feb3702b6de1e5146c796592448cc038dcf36a6aa6da30bc670
 - recv message: https://arbiscan.io/tx/0xc85b3c5504dc380f5bff96c33d313c9ef83805218502a95498c7c72304dfdb75
 
 ### Message from Optimism to Arbitrum via Layerzero
@@ -81,7 +82,8 @@
 - recv message : https://bscscan.com/tx/0x91fd97da2ef31b30681f1bb1a447195f90e5308f67e8d9df53706367bce28002
 
 ### Message from Binance to Arbitrum via Layerzero
-- send message: https://bscscan.com/tx/0x928732e93f0a496c7e88f56c8245c4254d5a560d4fae44ac2a12cd3e622c92d4- recv message: https://arbiscan.io/tx/0xbb8bf196981ce50e6492a0592308297c544286c08170ca19c462444ad3827be5
+- send message: https://bscscan.com/tx/0x928732e93f0a496c7e88f56c8245c4254d5a560d4fae44ac2a12cd3e622c92d4
+- recv message: https://arbiscan.io/tx/0xbb8bf196981ce50e6492a0592308297c544286c08170ca19c462444ad3827be5
 
 ### Message from Ethereum to Optimism via Layerzero
 - send message :  https://etherscan.io/tx/0x51924354785d1bdb0bb290ed65a54609ff83f130357f17d57f15291309632018
