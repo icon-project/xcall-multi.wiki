@@ -87,6 +87,9 @@
     - **BTP**: 
         - **Address**: 
         - **Connected Chains**: ICON, BSC
+    - **Layerzero**: 
+        - **Address**: 0x5EA66080F222d8C7AF0c6f184ADa90c9b7f20b91
+        - **Connected Chains**: AVALANCHE, BSC, OPTIMISM, ARBITRUM
 
 ### Testnet
 - **Network Id**: 0xaa36a7.eth2
@@ -125,6 +128,42 @@
 - **Network Id**: 0xa869.fuji
 - **Contract Address**: 0xb8baf62BEd55366042c0aF3ed5AE114609bf77AA
 - **Fee**: 0 AVAX
+- **Connections**:
+---
+## Base
+### Mainnet
+- **Network Id**: 0x2105.base
+- **Contract Address**: 0x7fdde482956770D148E055f9d2893f84a1B6B00B
+- **Fee**: 0.00045 ETH
+- **Connections**:
+### Testnet
+- **Network Id**: 0x14a33.base
+- **Contract Address**: 0xd6761944b408fE141BF82eA55E1290B4c26eED58
+- **Fee**: 0 ETH
+- **Connections**:
+---
+## Optimism
+### Mainnet
+- **Network Id**: 0xa.optimism
+- **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
+- **Fee**: 0.00045 ETH
+- **Connections**:
+### Testnet
+- **Network Id**: 0x66eee.optimism
+- **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
+- **Fee**: 0 ETH
+- **Connections**:
+---
+## Arbitrum
+### Mainnet
+- **Network Id**: 0xa4b1.arbitrum
+- **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
+- **Fee**: 0.00045 ETH
+- **Connections**:
+### Testnet
+- **Network Id**: 0xaa37dc.arbitrum
+- **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
+- **Fee**: 0 ETH
 - **Connections**:
 ---
 ## Havah
