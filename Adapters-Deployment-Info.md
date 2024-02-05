@@ -30,7 +30,8 @@
 - recv message: https://arbiscan.io/tx/0xec32bc21e7b201ef776fd5737d25a7c862b6a4a9d446dc215319e37b2fc9ecc2
 
 ### Message from Arbitrum to Avalanche via Wormhole
-- send message: https://arbiscan.io/tx/0x1376e7bd3894c906eec0063d5b617f28058a1f51c9890c6f94739535b78afd1d- recv message: https://snowtrace.io/tx/0x09b6066f3f04319bc0a29575ddaecf106288b30fbe2e075b712c41e7fc56261b
+- send message: https://arbiscan.io/tx/0x1376e7bd3894c906eec0063d5b617f28058a1f51c9890c6f94739535b78afd1d
+- recv message: https://snowtrace.io/tx/0x09b6066f3f04319bc0a29575ddaecf106288b30fbe2e075b712c41e7fc56261b
 
 ### Message from Arbitrum to Base via Wormhole
 - send message :  https://arbiscan.io/tx/0x8a6b797be37c282c71a93433bd717a554502d9b2f3ee09a586e0bf76856c51d3
@@ -53,7 +54,8 @@
 - recv message : https://bscscan.com/tx/0x744ec99a205285435d3ec8153170e035db06791f38f440cb4a0f5b3dd8909b19
 
 ### Message from Binance to Optimism via Layerzero
-- send message: https://bscscan.com/tx/0x6a5c467b0207e48aac736441015261e406ab6d4bab372f0ce91be89b277b70cc- recv message: https://optimistic.etherscan.io/tx/0x34e2a7e879c11f34b533d2edcf429c9be75effa097ec4dcab965762571b624f8
+- send message: https://bscscan.com/tx/0x6a5c467b0207e48aac736441015261e406ab6d4bab372f0ce91be89b277b70cc
+- recv message: https://optimistic.etherscan.io/tx/0x34e2a7e879c11f34b533d2edcf429c9be75effa097ec4dcab965762571b624f8
 
 ### Message from Optimism to Avalanche via Layerzero
 - send message :  https://optimistic.etherscan.io/tx/0x1cc9a063d5617bb183a573780127b2804bb6f5cbd12f96ec2d5db8056c2ff236
@@ -75,7 +77,8 @@
 - recv message : https://arbiscan.io/tx/0x2369ae3637defbf39400b4917e15fead42ad2637b38dbdda26fe389a47f46a34
 
 ### Message from Arbitrum to Optimism via Layerzero
-- send message: https://arbiscan.io/tx/0x2a9b25f7057be9e2481883006a421e48bc2e97d2bba0cac95dcad90ac6b8bcea- recv message: https://optimistic.etherscan.io/tx/0x40e1105aea9dcdd7e6c024bfd57644c5e485a6e169ccea9055e5aa6346b38df0
+- send message: https://arbiscan.io/tx/0x2a9b25f7057be9e2481883006a421e48bc2e97d2bba0cac95dcad90ac6b8bcea
+- recv message: https://optimistic.etherscan.io/tx/0x40e1105aea9dcdd7e6c024bfd57644c5e485a6e169ccea9055e5aa6346b38df0
 
 ### Message from Arbitrum to Binance via Layerzero
 - send message :  https://arbiscan.io/tx/0x9d07e1421eb226a154f68e9ff5114d7f28a01b66a20964f977e161aeede46685
