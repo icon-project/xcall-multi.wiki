@@ -111,10 +111,10 @@
         - **Connected Chains**: ICON, ETH
     - **Layerzero**:
         - **Address**: 0x8A30a5dfF069d9514032Ce0f3acb1e061925A02B
-        - **Connected Chains**: 
+        - **Connected Chains**: AVALANCHE, ETHEREUM, OPTIMISM, ARBITRUM
     - **Wormhole**:
         - **Address**: 0x5EA66080F222d8C7AF0c6f184ADa90c9b7f20b91
-        - **Connected Chains**: 
+        - **Connected Chains**: AVALANCHE
 ### Testnet
 - **Network Id**: 0x61.bsc
 - **Contract Address**: 0xC938B1B7C20D080Ca3B67eebBfb66a75Fb3C4995
@@ -132,10 +132,10 @@
 - **Connections**:
     - **Layerzero**:
         - **Address**: 0x590D8B4E42481DB3Bf61F095fA9E3602211Bf3E3
-        - **Connected Chains**: 
+        - **Connected Chains**: BINANCE, BASE, OPTIMISM, ARBITRUM
     - **Wormhole**:
         - **Address**: 0xfD1ffDFD32e6D37ffa4B0Db6Cb02d65E7B5c86b8
-        - **Connected Chains**: 
+        - **Connected Chains**: BINANCE, ETHEREUM, OPTIMISM, ARBITRUM
 ### Testnet
 - **Network Id**: 0xa869.fuji
 - **Contract Address**: 0xb8baf62BEd55366042c0aF3ed5AE114609bf77AA
@@ -150,7 +150,7 @@
 - **Connections**:
     - **Wormhole**:
         - **Address**: 0x27284f4B28b3B4fB75c8d6E583Dc26d071A344ba
-        - **Connected Chains**: 
+        - **Connected Chains**:AVALANCHE, OPTIMISM, ARBITRUM 
 ### Testnet
 - **Network Id**: 0x14a33.base
 - **Contract Address**: 0xd6761944b408fE141BF82eA55E1290B4c26eED58
@@ -165,10 +165,10 @@
 - **Connections**:
     - **Layerzero**:
         - **Address**: 0x8A30a5dfF069d9514032Ce0f3acb1e061925A02B
-        - **Connected Chains**: 
+        - **Connected Chains**: AVALANCHE, BASE, ARBITRUM
     - **Wormhole**:
         - **Address**: 0xEC535B12d91dAc4d0c1bDC44a41bc09A7c45bEAa
-        - **Connected Chains**: 
+        - **Connected Chains**: BINANCE, AVALANCHE, ETHEREUM, ARBITRUM
 ### Testnet
 - **Network Id**: 0x66eee.optimism
 - **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
@@ -183,10 +183,10 @@
 - **Connections**:
     - **Layerzero**:
         - **Address**: 0x8A30a5dfF069d9514032Ce0f3acb1e061925A02B
-        - **Connected Chains**: 
+        - **Connected Chains**: BINANCE, AVALANCHE, ETHEREUM,OPTIMISM
     - **Wormhole**:
         - **Address**: 0xEC535B12d91dAc4d0c1bDC44a41bc09A7c45bEAa
-        - **Connected Chains**: 
+        - **Connected Chains**: AVALANCHE, BASE, OPTIMISM
 ### Testnet
 - **Network Id**: 0xaa37dc.arbitrum
 - **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
