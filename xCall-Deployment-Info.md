@@ -138,7 +138,7 @@
         - **Connected Chains**: BINANCE, ETHEREUM, OPTIMISM, ARBITRUM
 ### Testnet
 - **Network Id**: 0xa869.fuji
-- **Contract Address**: 0xb8baf62BEd55366042c0aF3ed5AE114609bf77AA
+- **Contract Address**: 0x3f6391be658E9e163DA476b6ed1F6135cc29a376
 - **Fee**: 0 AVAX
 - **Connections**:
 ---
