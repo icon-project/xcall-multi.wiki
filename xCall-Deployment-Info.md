@@ -151,11 +151,18 @@
     - **Wormhole**:
         - **Address**: 0x27284f4B28b3B4fB75c8d6E583Dc26d071A344ba
         - **Connected Chains**:AVALANCHE, OPTIMISM, ARBITRUM 
-### Testnet
+### Testnet(Goerli)
 - **Network Id**: 0x14a33.base
 - **Contract Address**: 0xd6761944b408fE141BF82eA55E1290B4c26eED58
 - **Fee**: 0 ETH
 - **Connections**:
+
+## Testnet(Sepolia)
+- **Network Id**: 0x14a34.base
+- **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
+- **Fee**: 0 ETH
+- **Connections**:
+
 ---
 ## Optimism
 ### Mainnet
@@ -169,7 +176,7 @@
     - **Wormhole**:
         - **Address**: 0xEC535B12d91dAc4d0c1bDC44a41bc09A7c45bEAa
         - **Connected Chains**: BINANCE, AVALANCHE, ETHEREUM, ARBITRUM
-### Testnet
+### Testnet(Sepolia)
 - **Network Id**: 0x66eee.optimism
 - **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
 - **Fee**: 0 ETH
@@ -187,7 +194,7 @@
     - **Wormhole**:
         - **Address**: 0xEC535B12d91dAc4d0c1bDC44a41bc09A7c45bEAa
         - **Connected Chains**: AVALANCHE, BASE, OPTIMISM
-### Testnet
+### Testnet(Sepolia)
 - **Network Id**: 0xaa37dc.arbitrum
 - **Contract Address**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
 - **Fee**: 0 ETH
