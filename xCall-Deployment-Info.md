@@ -91,7 +91,7 @@
         - **Address**: 0x5EA66080F222d8C7AF0c6f184ADa90c9b7f20b91
         - **Connected Chains**: AVALANCHE, BSC, OPTIMISM, ARBITRUM
 
-### Testnet
+### Testnet [Sepolia]
 - **Network Id**: 0xaa36a7.eth2
 - **Contract Address**: 0x8E302b2fD7C10A0033e48EB0602Db3C7d6E0F506
 - **Fee**: 0 eth
@@ -203,12 +203,12 @@
 ## Havah
 ### Mainnet
 - Not deployed on mainnnet
-### Testnet
-- **Network Id**: 0x111.icon
-- **Contract Address**: cxf35c6158382096ea8cf7c54ee338ddfcaf2869a3
+### Testnet [Vega]
+- **Network Id**: 0x101.icon
+- **Contract Address**: cxd34a83458cb4adb49f48e411105f69ec35e3c3d5
 - **Fee**: 0 HVH
 - **Connections**:
     - **BTP**: 
-        - **Address**: cx60c1557a511326d16768b735c944023b514b55dc
-        - **Connected Chains**: ICON, ETH, BSC
+        - **Address**: cxbc156dbb9ce60e64d9ff02e5b95e206980b5cf5f
+        - **Connected Chains**: ICON
 
