@@ -9,7 +9,7 @@
         - **Connected Chains**: Archway, Neutron, Injective 
     - **BTP**: 
         - **Address**: cxee7a00755a757e3c519a0616456030e33dc9d47f
-        - **Connected Chains**: BSC, ETH
+        - **Connected Chains**: BSC, ETH, Havah
 ### Lisbon Testnet
 - **Network Id**: 0x2.icon
 - **Contract Address**: cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83
@@ -85,8 +85,8 @@
 - **Fee**: 0 eth
 - **Connections**:
     - **BTP**: 
-        - **Address**: 
-        - **Connected Chains**: ICON, BSC
+        - **Address**: 0xC355aDF0a9D64f29c0642adF8374f76a20B3fA9d
+        - **Connected Chains**: ICON, BSC, Havah
     - **Layerzero**: 
         - **Address**: 0x5EA66080F222d8C7AF0c6f184ADa90c9b7f20b91
         - **Connected Chains**: AVALANCHE, BSC, OPTIMISM, ARBITRUM
@@ -109,7 +109,7 @@
 - **Connections**:
     - **BTP**:
         - **Address**: 0x24415977c566f9300Ea6F0aC75AEA0c09C500e46
-        - **Connected Chains**: ICON, ETH
+        - **Connected Chains**: ICON, ETH, Havah
     - **Layerzero**:
         - **Address**: 0x8A30a5dfF069d9514032Ce0f3acb1e061925A02B
         - **Connected Chains**: AVALANCHE, ETHEREUM, OPTIMISM, ARBITRUM
@@ -208,7 +208,13 @@
 ---
 ## Havah
 ### Mainnet
-- Not deployed on mainnnet
+- **Network Id**: 0x100.icon
+- **Contract Address**: cx00104193d0a593c4b57fda544d1b7c88b8ed4fae
+- **Fee**: 0 HVH
+- **Connections**:
+    - **BTP**: 
+        - **Address**: cxcf2c8d58fd7bbd25866de0660b155f057ea489eb
+        - **Connected Chains**: ICON, ETH, BSC
 ### Testnet [Vega]
 - **Network Id**: 0x101.icon
 - **Contract Address**: cxd34a83458cb4adb49f48e411105f69ec35e3c3d5
