@@ -67,7 +67,7 @@
 - **Fee**: 0.005 inj
 - **Connections**:
     - **IBC**: 
-        - **Address**: inj14980ljp04rfcw67lzk0whmjwyt67xt2m3smk8q
+        - **Address**: inj15jcde723hrm5f4fx3r2stnq59jykt2askud8ht
         - **Connected Chains**: ICON 
 ### Testnet
 - **Network Id**: injective
