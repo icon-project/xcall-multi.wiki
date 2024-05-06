@@ -149,7 +149,7 @@
 ### Mainnet
 - **Network Id**: 0x2105.base
 - **Contract Address**: 0x7fdde482956770D148E055f9d2893f84a1B6B00B
-- **Fee**: 0.00045 ETH
+- **Fee**: 0.00004 ETH
 - **Connections**:
     - **Wormhole**:
         - **Address**: 0x27284f4B28b3B4fB75c8d6E583Dc26d071A344ba
