@@ -224,3 +224,13 @@
         - **Address**: cxbc156dbb9ce60e64d9ff02e5b95e206980b5cf5f
         - **Connected Chains**: ICON
 
+
+## SUI
+### Mainnet
+
+### Testnet [testnet]
+- **Network Id**: sui-test
+- **XCall-Package**: 0xba481bcd34c4c236b1ccda9d8cb549f03a80260d794285f2b2a6798170d8375d
+- **Xcall-Storage**: 0xf7269d4b09ee827e9c8a1b663b374619a40c3f89b7bacf03a6bb6629636399dc
+- **Fee**: 0 SUI
+
