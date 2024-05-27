@@ -93,7 +93,6 @@
 
 ### Testnet [Sepolia]
 - **Network Id**: 0xaa36a7.eth2
-- **Contract Address(Old)**: 0x8E302b2fD7C10A0033e48EB0602Db3C7d6E0F506
 - **Contract Address(Recommended)**: 0xB7039f15fFa33A6f44cA4913f33cE2adC0dbe71D
 - **Fee**: 0 eth
 - **Connections**:
@@ -118,7 +117,6 @@
         - **Connected Chains**: AVALANCHE
 ### Testnet
 - **Network Id**: 0x61.bsc
-- **Contract Address(Old)**: 0xC938B1B7C20D080Ca3B67eebBfb66a75Fb3C4995
 - **Contract Address(Recommended)**: 0xD59C71E42a1Fc070e4c2c94f0eAE0840043681D0
 - **Fee**: 0 BNB
 - **Connections**:
@@ -140,7 +138,6 @@
         - **Connected Chains**: BINANCE, ETHEREUM, OPTIMISM, ARBITRUM
 ### Testnet
 - **Network Id**: 0xa869.fuji
-- **Contract Address(Old)**: 0x3f6391be658E9e163DA476b6ed1F6135cc29a376
 - **Contract Address(Recommended)**: 0x28ecb198e86a7FcA1cf51032635967fc26cDDAaD
 - **Fee**: 0 AVAX
 - **Connections**:
@@ -162,7 +159,6 @@
 
 ## Testnet(Sepolia)
 - **Network Id**: 0x14a34.base
-- **Contract Address(Old)**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
 - **Contract Address(Recommended)**: 0x0B59764C48297E768c135b8D072F9884a37EB84c
 - **Fee**: 0 ETH
 - **Connections**:
@@ -182,7 +178,6 @@
         - **Connected Chains**: BINANCE, AVALANCHE, ETHEREUM, ARBITRUM
 ### Testnet(Sepolia)
 - **Network Id**: 0x66eee.optimism
-- **Contract Address(Old)**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
 - **Contract Address(Recommended)**: 0x9835d02616f76Dc5f92E689F49b08566CFAFafcA
 - **Fee**: 0 ETH
 - **Connections**:
@@ -201,7 +196,6 @@
         - **Connected Chains**: AVALANCHE, BASE, OPTIMISM
 ### Testnet(Sepolia)
 - **Network Id**: 0xaa37dc.arbitrum
-- **Contract Address(Old)**: 0x2Ca03A78001b9c2E18D56Daa27b0A6BB9761eBCD
 - **Contract Address(Recommended)**: 0x52eC9a532439AAB34FbbD20aFb3D2351fA982583
 - **Fee**: 0 ETH
 - **Connections**:
