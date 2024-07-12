@@ -38,7 +38,7 @@
 - **Fee**: 0 arch
 - **Connections**:
     - **IBC**: 
-        - **Address**: archway1g50cyunyu38lfvx38ehwuwur9na7r4lfkthhwrr8j54ays68y46q292w0e
+        - **Address**: archway1jac5l0mh0zygety4yh8r8qux8r3u3dxnkfjq6ur9djvrwhz8ddwqygsf9l
         - **Connected Chains**: ICON 
 
 ---
