@@ -198,8 +198,8 @@
 ## Polygon
 ### Mainnet
 - **Network Id**: 0x89.polygon
-- **Contract Address**: 
-- **Fee**: 
+- **Contract Address**: 0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b
+- **Fee**: 0.2 MATIC
 
 ### Testnet(Amoy)
 - **Network Id**: 0x13882.polygon
