@@ -151,11 +151,6 @@
     - **Wormhole**:
         - **Address**: 0x27284f4B28b3B4fB75c8d6E583Dc26d071A344ba
         - **Connected Chains**:AVALANCHE, OPTIMISM, ARBITRUM 
-### Testnet(Goerli)
-- **Network Id**: 0x14a33.base
-- **Contract Address**: 0xd6761944b408fE141BF82eA55E1290B4c26eED58
-- **Fee**: 0 ETH
-- **Connections**:
 
 ## Testnet(Sepolia)
 - **Network Id**: 0x14a34.base
