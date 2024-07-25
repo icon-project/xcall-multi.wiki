@@ -200,6 +200,18 @@
 - **Fee**: 0 ETH
 - **Connections**:
 ---
+## Polygon
+### Mainnet
+- **Network Id**: 0x89.polygon
+- **Contract Address**: 
+- **Fee**: 
+
+### Testnet(Amoy)
+- **Network Id**: 0x13882.polygon
+- **Contract Address**: 0x0B59764C48297E768c135b8D072F9884a37EB84c
+- **Fee**: 0 ETH
+
+---
 ## Havah
 ### Mainnet
 - **Network Id**: 0x100.icon
