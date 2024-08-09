@@ -233,6 +233,6 @@
 - **Network Id**: sui-test
 - **XCall-Package**: 0x9d5537b32615593cb0b5aaa49ef06bd67f2bd8de0ab35d3c6aaaebc67b87e005
 - **Xcall-Storage**: 0x435d128b271755e8d8a80a18e2fd16682c87bdb0b0a43bfa686eead49ae38da1
-- **Connection-id**: centralized-1
+- **Registered-Connections**: centralized-1, centralized-2
 - **Fee**: 0 SUI
 
