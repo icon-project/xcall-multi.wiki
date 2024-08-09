@@ -231,7 +231,8 @@
 
 ### Testnet [testnet]
 - **Network Id**: sui-test
-- **XCall-Package**: 0x25f664e39077e1e7815f06a82290f2aa488d7f5139913886ad8948730a98977d
-- **Xcall-Storage**: 0xde9b85d02710e2651f530e83ba2fb1daea45fd05e72f1c0dd2398239b917b46c
+- **XCall-Package**: 0x9d5537b32615593cb0b5aaa49ef06bd67f2bd8de0ab35d3c6aaaebc67b87e005
+- **Xcall-Storage**: 0x435d128b271755e8d8a80a18e2fd16682c87bdb0b0a43bfa686eead49ae38da1
+- **Connection-id**: centralized-1
 - **Fee**: 0 SUI
 
