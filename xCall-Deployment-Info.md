@@ -231,6 +231,10 @@
 - **Network Id**: sui
 - **XCall-Package**: 0x1c53e2304b957a2dc6facccc53d2dd3c2e08066614ea05a5c0af14d72ac496e3
 - **Xcall-Storage**: 0xe9ae3e2d32cdf659ad5db4219b1086cc0b375da5c4f8859c872148895a2eace2
+- **XCall-Admin-Cap**: 0x9c5c943c7751d09881e8d714b6a2da2f794fed2158b4d0dbea7eb8c3a8a44b99
+  **Admin**: 0xbd9a911958d27834c42cb21570583bf3e5023816a0b802aad7296b790d667c78
+- **centralized-1 connection cap id**: 0x81690c47dc875c289e0a17996aabd3f2532ebc574c64f72edc9324f631de1079
+- **centralized-2 connection cap id**: 0x952c090e37923824a4a974a08edf4016f64d41aaae21ef30b7a9ced684b3006e
 - **Registered-Connections**: centralized-1, centralized-2
 - **Fee**: 0.11 SUI
 
