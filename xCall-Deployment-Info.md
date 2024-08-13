@@ -228,6 +228,11 @@
 
 ## SUI
 ### Mainnet
+- **Network Id**: sui
+- **XCall-Package**: 0x1c53e2304b957a2dc6facccc53d2dd3c2e08066614ea05a5c0af14d72ac496e3
+- **Xcall-Storage**: 0xe9ae3e2d32cdf659ad5db4219b1086cc0b375da5c4f8859c872148895a2eace2
+- **Registered-Connections**: centralized-1, centralized-2
+- **Fee**: 0.11 SUI
 
 ### Testnet [testnet]
 - **Network Id**: sui-test
