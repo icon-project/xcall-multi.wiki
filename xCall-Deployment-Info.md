@@ -225,7 +225,7 @@
         - **Address**: cxbc156dbb9ce60e64d9ff02e5b95e206980b5cf5f
         - **Connected Chains**: ICON
 
-
+---
 ## SUI
 ### Mainnet
 - **Network Id**: sui
