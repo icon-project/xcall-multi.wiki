@@ -35,7 +35,7 @@
 ### Testnet
 - **Network Id**: archway
 - **Contract Address**: archway1h04c8eqr99dnsw6wqx80juj2vtuxth70eh65cf6pnj4zan6ms4jqshc5wk
-- **Fee**: 0 arch
+- **Fee**: 0.1 arch
 - **Connections**:
     - **IBC**: 
         - **Address**: archway1jac5l0mh0zygety4yh8r8qux8r3u3dxnkfjq6ur9djvrwhz8ddwqygsf9l
