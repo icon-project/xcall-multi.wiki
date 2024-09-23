@@ -249,3 +249,29 @@
 - **Registered-Connections**: centralized-1, centralized-2
 - **Fee**: 0 SUI
 
+---
+
+## Stellar
+### Mainnet
+- **Network Id**: stellar
+- **Contract Address**: 
+- **Fee**: 1.07 XLM
+- **Connections**:
+- **Connections**:
+    - **Centralized-1**: 
+        - **Address**: CC3DLZGJTICOTAXHGC4JNSR3IWARLRYJJTZONVOTDS3G2K35REFHITOH
+    - **Centralized-2**: 
+        - **Address**: CB7XOLRD5ZO5XO2LGCECMBN7YZVW3EGY7EL7CUDWPBP3DYTQ4HCFQFW5
+
+### Testnet
+- **Network Id**: stellar-test
+- **Contract Address**: CCBML52W3LR4OGKB7F5RJCADHET6QV3MX6PKWPFPWZVGCZSS6XZXMQIP
+- **Fee**: 0 XLM
+- **Connections**:
+    - **Centralized-1**: 
+        - **Address**: CC3DLZGJTICOTAXHGC4JNSR3IWARLRYJJTZONVOTDS3G2K35REFHITOH
+    - **Centralized-2**: 
+        - **Address**: CB7XOLRD5ZO5XO2LGCECMBN7YZVW3EGY7EL7CUDWPBP3DYTQ4HCFQFW5
+
+
+---
