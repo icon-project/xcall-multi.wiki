@@ -254,14 +254,14 @@
 ## Stellar
 ### Mainnet
 - **Network Id**: stellar
-- **Contract Address**: 
+- **Contract Address**: CB6IJRLOWGQXUDSYGFOAAZYVOESQ6TVSTU3242I7PG3LH7F43PPX2HE6
 - **Fee**: 1.07 XLM
 - **Connections**:
 - **Connections**:
     - **Centralized-1**: 
-        - **Address**: CC3DLZGJTICOTAXHGC4JNSR3IWARLRYJJTZONVOTDS3G2K35REFHITOH
+        - **Address**: CBPJSDR2QRMFUX25S5JXQMXDDMQVTN5M3TNYSCGFUJCCZ2LAJLKNJACQ
     - **Centralized-2**: 
-        - **Address**: CB7XOLRD5ZO5XO2LGCECMBN7YZVW3EGY7EL7CUDWPBP3DYTQ4HCFQFW5
+        - **Address**: CBXK5AZWM7AE5HF7KKZYXU7NVMMXIA4K3D5H5LV7LW23ZBE7HBAH3RVC
 
 ### Testnet
 - **Network Id**: stellar-test
