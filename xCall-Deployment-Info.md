@@ -275,3 +275,29 @@
 
 
 ---
+
+
+## Solana
+### Mainnet
+- **Network Id**: solana
+- **Contract Address**: 3LWnGCRFuS4TJ5WeDKeWdoSRptB2tzeEFhSBFFu4ogMo
+- **Fee**: 0.0006 SOL
+- **Connections**:
+- **Connections**:
+    - **Centralized-1**: 
+        - **Address**: 3FYPqMDqxXi1jtFxj4weW3etedRb1bXMnMTPVS9UHgvH
+    - **Centralized-2**: 
+        - **Address**: DWhzoYAJPvRnPspzDs6PNNzTh5povHNWLpjSn5xCamuk
+
+### Testnet
+- **Network Id**: solana-test
+- **Contract Address**: BknkMw3sonNXVTW2mzuhKEJmmt4PSVei1HbQiDuWVny4
+- **Fee**: 0 SOL
+- **Connections**:
+    - **Centralized-1**: 
+        - **Address**: Hch96XZHaSEqaX5LBiMQ9dXVJXCSexJFpMMX5s6mS7ad
+    - **Centralized-2**: 
+        - **Address**: 9AQweV7eGvXAq4M2UAGYmTds7vN73LH453jUwXA5Uv4q
+
+
+---
