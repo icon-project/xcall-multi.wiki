@@ -84,7 +84,7 @@
 - **Contract Address**: 0xfc83a3f252090b26f92f91dfb9dc3eb710adaf1b
 - **Fee**: 0 eth
 - **Connections**:
-    - **BTP**: 
+    - **BTP**: 0x693a60a5098b346acb773e37bff767fa90c85645ca9dba5d63741cf2bea848eb
         - **Address**: 0xC355aDF0a9D64f29c0642adF8374f76a20B3fA9d
         - **Connected Chains**: ICON, BSC, Havah
     - **Layerzero**: 
@@ -206,6 +206,22 @@
 - **Contract Address**: 0x0B59764C48297E768c135b8D072F9884a37EB84c
 - **Fee**: 0 ETH
 
+---
+
+## Nibiru
+### Mainnet
+- **Network Id**: 
+- **Contract Address**: 
+- **Fee**: 
+- **Connections**:
+   
+### Testnet
+- **Network Id**: 0x1c2a.nibiru
+- **Contract Address**: 0x49Fe4CbB645CfE997465CA9F70f03DD9c58d1acF
+- **Fee**: 0 AVAX
+- **Connections**:
+    nibiru-connection=0x67a8CF2543a30b292a443430df213983951DCA08
+    icon-connection=cxb88bb7363ab0e1a0c09c022d301d3a3c20950fda
 ---
 ## Havah
 ### Mainnet
