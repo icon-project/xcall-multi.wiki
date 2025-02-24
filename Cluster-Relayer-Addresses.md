@@ -1,6 +1,13 @@
-## Mainnet Cluster Connection Addresses
+## Mainnet Cluster ICON relayer Addresses
+```
+LEADER= hxaf688a477c64bcef43f3f89392e8f5ded719f5f7
+FOLLOWER-0= hxcf46786486d33aea420b4ad6c3c6be0810060272
+FOLLOWER-1= hxa64c23ce0642817c2fb1f20c27b235cf1592812f
+FOLLOWER-2= hx44da6f6f6c8e2203707045cd534231ec082a6337
 ```
 
+## Mainnet Cluster Contract Addresses
+```
 AGGREGATOR=cxb2f67b60ef68f8f239d247e1f23412c0685d4b9b
 
 ICON_CLUSTER=cxdbfb9d63e84e6ad6ab301a2f2ef6b6e6e9227cbe
